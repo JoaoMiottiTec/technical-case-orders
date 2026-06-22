@@ -1,0 +1,186 @@
+[
+  {
+    "id": "ORD-001",
+    "customerName": "Ana Souza",
+    "customerEmail": "ANA@EMAIL.COM",
+    "amount": "R$ 1.200,50",
+    "status": "PAGO",
+    "createdAt": "2026-06-01"
+  },
+  {
+    "id": "ORD-002",
+    "customerName": " ana souza ",
+    "customerEmail": " ana@email.com ",
+    "amount": "1,200.50",
+    "status": "paid",
+    "createdAt": "01/06/2026"
+  },
+  {
+    "id": "ORD-003",
+    "customerName": "Carlos Lima",
+    "customerEmail": "carlos.lima@email.com",
+    "amount": "1200.50",
+    "status": "pago",
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "ORD-004",
+    "customerName": "Maria Santos",
+    "customerEmail": "maria@email.com",
+    "amount": "R$ 99,90",
+    "status": "PENDING",
+    "createdAt": "2026-05-20"
+  },
+  {
+    "id": "ORD-005",
+    "customerName": "John Smith",
+    "customerEmail": "john@email.com",
+    "amount": 250,
+    "status": "pendente",
+    "createdAt": "15/05/2026"
+  },
+  {
+    "id": "ORD-006",
+    "customerName": "Peter Walsh",
+    "customerEmail": "peter@email.com",
+    "amount": "R$ 450,00",
+    "status": "cancelado",
+    "createdAt": "2026-04-10"
+  },
+  {
+    "id": "ORD-007",
+    "client": "XYZ Corp Ltd",
+    "email": "contact@xyz.com",
+    "value": "R$ 3.500,00",
+    "status": "PAID",
+    "date": "10/04/2026"
+  },
+  {
+    "id": "ORD-008",
+    "customerName": "Lucia Ferreira",
+    "customerEmail": "invalid-email",
+    "amount": "N/A",
+    "status": "paid",
+    "createdAt": "2026-03-01"
+  },
+  {
+    "id": "ORD-009",
+    "customerName": "Robert Costa",
+    "customerEmail": null,
+    "amount": null,
+    "status": "paid",
+    "createdAt": "2026-02-28"
+  },
+  {
+    "id": "ORD-010",
+    "customerName": "Fernanda Rocha",
+    "customerEmail": "",
+    "amount": "-",
+    "status": "CANCELLED",
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "ORD-011",
+    "customerName": "ANA SOUZA",
+    "customerEmail": "ana@email.com",
+    "amount": "R$ 500,00",
+    "status": "paid ",
+    "createdAt": "2026-06-10"
+  },
+  {
+    "id": "ORD-012",
+    "customerName": "Ana  Souza",
+    "customerEmail": "ana@email.com",
+    "amount": "R$ 300,00",
+    "status": " PAID",
+    "createdAt": "2026-06-12"
+  },
+  {
+    "id": "ORD-013",
+    "customerName": "NBSP Test",
+    "customerEmail": "nbsp@test.com",
+    "amount": "R$ 150,00",
+    "status": "paid\u00A0",
+    "createdAt": "2026-06-14"
+  },
+  {
+    "id": "ORD-014",
+    "customerName": "Cyrillic Test",
+    "customerEmail": "cyrillic@test.com",
+    "amount": "R$ 200,00",
+    "status": "pаid",
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "ORD-015",
+    "customerName": "Refund Customer",
+    "customerEmail": "refund@email.com",
+    "amount": "R$ 75,00",
+    "status": "estornado",
+    "createdAt": "2026-05-01"
+  },
+  {
+    "id": "ORD-016",
+    "customerName": "Reimbursement Customer",
+    "customerEmail": "reimburse@email.com",
+    "amount": "R$ 120,00",
+    "status": "reembolsado",
+    "createdAt": "2026-05-05"
+  },
+  {
+    "id": "ORD-017",
+    "customerName": "High Value Cancelled Customer",
+    "customerEmail": "cancelled@email.com",
+    "amount": "R$ 99999,99",
+    "status": "cancelled",
+    "createdAt": "2026-04-01"
+  },
+  {
+    "id": "ORD-018",
+    "customerName": "Invalid ISO Date",
+    "customerEmail": "date1@email.com",
+    "amount": "R$ 100,00",
+    "status": "paid",
+    "createdAt": "2026-13-01"
+  },
+  {
+    "id": "ORD-019",
+    "customerName": "Invalid BR Date",
+    "customerEmail": "date2@email.com",
+    "amount": "R$ 100,00",
+    "status": "paid",
+    "createdAt": "31/02/2026"
+  },
+  {
+    "id": "ORD-020",
+    "customerName": "Empty Date",
+    "customerEmail": "date3@email.com",
+    "amount": "R$ 100,00",
+    "status": "paid",
+    "createdAt": ""
+  },
+  {
+    "id": "ORD-001",
+    "customerName": "Duplicate ID",
+    "customerEmail": "dup@email.com",
+    "amount": "R$ 999,00",
+    "status": "paid",
+    "createdAt": "2026-06-20"
+  },
+  {
+    "id": "ORD-021",
+    "customerName": "Unknown Status",
+    "customerEmail": "unknown@email.com",
+    "amount": "R$ 50,00",
+    "status": "PROCESSING",
+    "createdAt": "2026-06-18"
+  },
+  {
+    "id": "ORD-022",
+    "customerName": "Refund EN",
+    "customerEmail": "refund@email.com",
+    "amount": "R$ 80,00",
+    "status": "refunded",
+    "createdAt": "2026-05-25"
+  }
+]
